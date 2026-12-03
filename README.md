@@ -49,15 +49,15 @@ the following paths:
   LAN Connection                                Team Lobby
   --------------------------------------------- ------------------------------------
   ![LAN                                         ![Team
-  Connection](hostclient.png)   Lobby](teamselection.png)
+  Connection](Readme/hostclient.png)   Lobby](Readme/teamselection.png)
 
   ----------------------------------------------------------------------------------
 
   -------------------------------------------------------------------------------------
   Agent Selection                               Gameplay
   --------------------------------------------- ---------------------------------------
-  ![Agent                                       ![Gameplay](gameplay.png)
-  Selection](characterselection.png)   
+  ![Agent                                       ![Gameplay](Readme/gameplay.png)
+  Selection](Readme/characterselection.png)   
 
   -------------------------------------------------------------------------------------
 
