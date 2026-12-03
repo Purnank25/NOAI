@@ -1,4 +1,4 @@
-# Tactical Bomb Defusal
+# NOAI
 
 A **3v3 tactical LAN multiplayer shooter** developed in Unity, featuring
 team-based combat, agent selection, and unique character abilities.
@@ -28,7 +28,7 @@ in tactical arena gameplay.
 
 -   Unity
 -   C#
--   LAN Multiplayer Networking
+-   LAN Multiplayer Networking using Netcode
 
 ## Gameplay Overview
 
@@ -45,21 +45,20 @@ in tactical arena gameplay.
 Add your screenshots to a `Screenshots` folder in the repository and use
 the following paths:
 
-  ----------------------------------------------------------------------------------
-  LAN Connection                                Team Lobby
-  --------------------------------------------- ------------------------------------
-  ![LAN                                         ![Team
-  Connection](Readme/hostclient.png)   Lobby](Readme/teamselection.png)
+  ### LAN Connection                               
 
-  ----------------------------------------------------------------------------------
+  ![LAN Connection](Readme/hostclient.png)   
 
-  -------------------------------------------------------------------------------------
-  Agent Selection                               Gameplay
-  --------------------------------------------- ---------------------------------------
-  ![Agent                                       ![Gameplay](Readme/gameplay.png)
-  Selection](Readme/characterselection.png)   
+  
+### Team Lobby
 
-  -------------------------------------------------------------------------------------
+ ![Team Lobby](Readme/teamselection.png)
+
+  ### Agent Selection                             
+
+  ![Agent Selection](Readme/characterselection.png)   
+ ### Gameplay
+ ![Gameplay](Readme/gameplay.png)
 
 ## Project Status
 
